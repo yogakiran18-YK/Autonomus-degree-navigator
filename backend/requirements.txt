@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+spacy
+nltk
+transformers
+torch
+neo4j
+chromadb
+faiss-cpu
+beautifulsoup4
+requests
